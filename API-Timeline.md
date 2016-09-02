@@ -3,6 +3,8 @@ Get a user's timeline. Returns a list of **CustomStatus** objects.
 
 ## Method
 `$isaacTwitterTool.getTimeLine()`
+`$isaacTwitterTool.getTimeLine(int count)`
+`$isaacTwitterTool.getTimeLine(int count, String screenName)`
 
 ## Parameters
 <table>
