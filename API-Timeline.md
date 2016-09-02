@@ -28,7 +28,10 @@ This method returns a list of **CustomStatus** objects.
 
 ## CustomStatus Fields
 <table>
-
+<tr>
+<th>Field</th>
+<th>Type</th>
+</tr>
 <tr>
 <td valign="top"><b>createdAt</b></td>
 <td>date</td>
