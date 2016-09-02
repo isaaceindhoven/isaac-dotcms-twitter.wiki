@@ -36,10 +36,6 @@ This method returns a list of **CustomStatus** objects.
 </tr>
 <tr>
 <td valign="top"><b>createdAt</b></td>
-<td>date</td>
-</tr>
-<tr>
-<td valign="top"><b>createdAt</b></td>
 <td>Date</td>
 </tr>
 <tr>
