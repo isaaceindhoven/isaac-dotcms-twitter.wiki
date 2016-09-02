@@ -15,3 +15,16 @@ Get a user's timeline. Returns a list of **CustomStatus** objects.
 <td>Screen name of the user for which the timeline should be retrieved, default is set to configured user.<br><br><i>Example: isaaceindhoven</i></td>
 </tr>
 </table>
+
+## Response
+This method returns a list of **CustomStatus** objects.
+
+## CustomStatus Fields
+<table>
+
+<tr>
+<td valign="top"><b>createdAt</b></td>
+<td>date</td>
+</tr>
+
+</table>
