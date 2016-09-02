@@ -7,11 +7,18 @@ Get a user's timeline. Returns a list of **CustomStatus** objects.
 ## Parameters
 <table>
 <tr>
-<td valign="top"><b>count</b><br>int<br><i>optional</i></td>
+<th>Field</th>
+<th>Type</th> 
+<th>Description</th>
+</tr>
+<tr>
+<td valign="top"><b>count</b><br><i>optional</i></td>
+<td>int</td>
 <td>Number of tweets to retrieve, default is set to 10.<br><br><i>Example: 100</i></td>
 </tr>
 <tr>
-<td valign="top"><b>screenName</b><br>String<br><i>optional</i></td>
+<td valign="top"><b>screenName</b><br><i>optional</i></td>
+<td>String</td>
 <td>Screen name of the user for which the timeline should be retrieved, default is set to configured user.<br><br><i>Example: isaaceindhoven</i></td>
 </tr>
 </table>
