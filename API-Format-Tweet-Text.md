@@ -19,4 +19,4 @@ Takes a CustomStatus object and retrieves the tweet text and formats it. It adds
 </table>
 
 ## Response
-Returns a formatted **CustomStatus** in string format.
+Returns a formatted **[CustomStatus](https://github.com/isaaceindhoven/DotCMS-Twitter/wiki/API-Timeline#customstatus-fields)** in string format.
