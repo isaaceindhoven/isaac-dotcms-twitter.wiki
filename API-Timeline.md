@@ -1,5 +1,5 @@
 ## Description
-Get a user's timeline. Returns a list of **CustomStatus** objects.
+Get a user's timeline.
 
 ## Methods
 `$isaacTwitterTool.getTimeLine()`<br>
@@ -26,7 +26,7 @@ Get a user's timeline. Returns a list of **CustomStatus** objects.
 </table>
 
 ## Response
-This method returns a list of **CustomStatus** objects.
+Returns a list of **CustomStatus** objects.
 
 ## CustomStatus Fields
 <table>
